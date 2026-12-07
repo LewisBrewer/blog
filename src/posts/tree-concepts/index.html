@@ -1,0 +1,61 @@
+---json
+{
+  "title": "Tree Concepts",
+  "summary": "First experiments in trees, grouping and cutting down asset requirements and some 3d tests",
+  "date": "2026-11-11",
+  "topics": [
+    "Art",
+    "Campaign map"
+  ],
+  "series": "Map",
+  "seriesSlug": "map",
+  "seriesAll": [
+    {
+      "name": "Map",
+      "slug": "map"
+    },
+    {
+      "name": "Taua dev log",
+      "slug": "taua-dev-log"
+    }
+  ],
+  "slug": "tree-concepts",
+  "permalink": "/tree-concepts/",
+  "cover": {
+    "src": "/media/tree-concepts/ff9c11ee75-1280.webp",
+    "thumb": "/media/tree-concepts/ff9c11ee75-640.webp",
+    "avif": "/media/tree-concepts/ff9c11ee75-640.avif 640w, /media/tree-concepts/ff9c11ee75-1280.avif 1280w, /media/tree-concepts/ff9c11ee75-1410.avif 1410w",
+    "webp": "/media/tree-concepts/ff9c11ee75-640.webp 640w, /media/tree-concepts/ff9c11ee75-1280.webp 1280w, /media/tree-concepts/ff9c11ee75-1410.webp 1410w",
+    "width": 1410,
+    "height": 725,
+    "alt": "",
+    "og": "/media/tree-concepts/ff9c11ee75-og.jpg"
+  },
+  "wordCount": 683,
+  "readingMinutes": 3,
+  "draft": false,
+  "source": {
+    "doc": "Taua_Blog_drafts",
+    "tab": "Tree Concepts"
+  },
+  "dateModified": "2026-11-11"
+}
+---
+<figure class="epigraph"><blockquote><p>“I think that I shall never see<br>A poem lovely as a tree”</p></blockquote><figcaption>Joyce Kilmer, 1913</figcaption></figure>
+<p>Before modelling a single tree for Taua’s campaign map, I drew up a quick size chart for a slice of Northland. I split it into forest, scrub and coast, and lined every species up against a 45 metre scale. Kauri and kahikatea sit at the top. Below them come the canopy trees, mamaku and nīkau, then mānuka, harakeke and bracken. Tī kōuka, pōhutukawa and toetoe hold the coast.</p>
+<figure class="figure"><picture><source type="image/avif" srcset="/media/tree-concepts/a9571786a9-640.avif 640w, /media/tree-concepts/a9571786a9-1280.avif 1280w, /media/tree-concepts/a9571786a9-1920.avif 1920w" sizes="(min-width: 1100px) 1040px, 100vw"><source type="image/webp" srcset="/media/tree-concepts/a9571786a9-640.webp 640w, /media/tree-concepts/a9571786a9-1280.webp 1280w, /media/tree-concepts/a9571786a9-1920.webp 1920w" sizes="(min-width: 1100px) 1040px, 100vw"><img src="/media/tree-concepts/a9571786a9-1280.webp" alt="" width="1920" height="770" fetchpriority="high" decoding="async"></picture></figure>
+<p>The chart showed me a big problem straight away. If I built every species at every age for every biome, I’d be buried in assets. And on a campaign map, nobody zooms in far enough to tell a pūriri from a taraire. So I grouped them into 4 classes and then merged as many as possible, which cut the plan from 45 models to around 18ish.</p>
+<p><strong>Hero assets</strong><br>Heroes stand about twice as tall as the canopy, so they poke out through the top of the forest. In Northland that means kauri and kahikatea. In open country or on the coast, a hero can stand alone: a pōhutukawa on a headland, or a rātā left standing in cleared ground.</p>
+<p>Heroes will also matter in play. Each area will have hero slots that fill or empty as the forest changes. I haven’t settled the formula yet, but the aim is that you can count the giants and see how much old forest a region has left, so at a glance you can see how rich a Kauri forest is in a particular area and how much has been milled.</p>
+<p><strong>Canopy</strong><br>The canopy makes up most of the forest, and it’s generic on purpose. Five clusters cover the whole country: northern broadleaf, lowland podocarp, beech, coastal and montane. Each one is a set of soft, rounded blobs, there for mass and colour rather than telling species apart.</p>
+<p><strong>In-betweens</strong><br>Mamaku, nīkau and tī kōuka don’t fit either group. They’re too short to be heroes, and their shapes are too distinctive to melt into a canopy blob. You can recognise a tree fern crown or a cabbage tree’s tufted head from a long way off, and both say Aotearoa. They get their own small class that jutts out of forest canopys, and tī kōuka also dots open ground.</p>
+<p><strong>Ground clutter</strong><br>Clutter dresses up the open ground with toetoe, mānuka, harakeke and bracken. It breaks up flat terrain and gives scrub and coast their own texture.</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">Class</th><th scope="col">Asset</th><th scope="col">Covers</th><th scope="col">Where</th></tr></thead><tbody><tr><td>Hero</td><td>Kauri</td><td></td><td>Upper North Island</td></tr><tr><td>Hero</td><td>Kahikatea</td><td></td><td>Swamp and lowland forest</td></tr><tr><td>Hero</td><td>Rimu</td><td></td><td>Podocarp forest</td></tr><tr><td>Hero</td><td>Tōtara</td><td></td><td>Lowland and inland forest</td></tr><tr><td>Hero</td><td>Rātā</td><td>northern, southern</td><td>Forest, cleared ground</td></tr><tr><td>Hero</td><td>Mountain Beech</td><td></td><td>Beech Forest</td></tr><tr><td>Hero</td><td>Pōhutukawa</td><td></td><td>Northern coast</td></tr><tr><td>In-between</td><td>Tree fern</td><td>mamaku, ponga</td><td>Mid-storey, forest edges</td></tr><tr><td>In-between</td><td>Nīkau</td><td></td><td>Lowland forest</td></tr><tr><td>In-between</td><td>Tī kōuka</td><td></td><td>Open ground, coast</td></tr><tr><td>Canopy</td><td>Northern broadleaf</td><td>taraire, pūriri, kohekohe</td><td>Northland, Auckland</td></tr><tr><td>Canopy</td><td>Lowland podocarp</td><td>tawa, mataī, miro, hīnau</td><td>North Island lowlands</td></tr><tr><td>Canopy</td><td>Beech</td><td>tawhai and kin</td><td>Ranges, Te Waipounamu</td></tr><tr><td>Canopy</td><td>Coastal broadleaf</td><td>karaka, ngaio, karo</td><td>Coastal fringe</td></tr><tr><td>Canopy</td><td>Montane</td><td>kāmahi, Hall’s tōtara</td><td>Uplands, Central Plateau</td></tr><tr><td>Clutter</td><td>Toetoe</td><td></td><td>Open ground, coast</td></tr><tr><td>Clutter</td><td>Mānuka</td><td>mānuka, kānuka</td><td>Scrub, cleared land</td></tr><tr><td>Clutter</td><td>Harakeke</td><td></td><td>Wetland, open ground</td></tr><tr><td>Clutter</td><td>Bracken</td><td></td><td>Fernland, cleared land</td></tr></tbody></table></div>
+<figure class="figure"><picture><source type="image/avif" srcset="/media/tree-concepts/b6cf9b9633-640.avif 640w, /media/tree-concepts/b6cf9b9633-1280.avif 1280w, /media/tree-concepts/b6cf9b9633-1336.avif 1336w" sizes="(min-width: 1100px) 1040px, 100vw"><source type="image/webp" srcset="/media/tree-concepts/b6cf9b9633-640.webp 640w, /media/tree-concepts/b6cf9b9633-1280.webp 1280w, /media/tree-concepts/b6cf9b9633-1336.webp 1336w" sizes="(min-width: 1100px) 1040px, 100vw"><img src="/media/tree-concepts/b6cf9b9633-1280.webp" alt="" width="1336" height="511" loading="lazy" decoding="async"></picture></figure>
+<figure class="figure"><picture><source type="image/avif" srcset="/media/tree-concepts/33c3655b2c-640.avif 640w, /media/tree-concepts/33c3655b2c-1280.avif 1280w, /media/tree-concepts/33c3655b2c-1360.avif 1360w" sizes="(min-width: 1100px) 1040px, 100vw"><source type="image/webp" srcset="/media/tree-concepts/33c3655b2c-640.webp 640w, /media/tree-concepts/33c3655b2c-1280.webp 1280w, /media/tree-concepts/33c3655b2c-1360.webp 1360w" sizes="(min-width: 1100px) 1040px, 100vw"><img src="/media/tree-concepts/33c3655b2c-1280.webp" alt="Rough Asset Pass. Very Lowpoly with generic textures." width="1360" height="457" loading="lazy" decoding="async"></picture><figcaption><span class="caption">Rough Asset Pass. Very Lowpoly with generic textures.</span></figcaption></figure>
+<figure class="figure figure--gallery"><div class="gallery gallery--3"><picture><source type="image/avif" srcset="/media/tree-concepts/7b9899d2b7-640.avif 640w, /media/tree-concepts/7b9899d2b7-1280.avif 1280w, /media/tree-concepts/7b9899d2b7-1393.avif 1393w" sizes="(min-width: 1100px) 500px, 50vw"><source type="image/webp" srcset="/media/tree-concepts/7b9899d2b7-640.webp 640w, /media/tree-concepts/7b9899d2b7-1280.webp 1280w, /media/tree-concepts/7b9899d2b7-1393.webp 1393w" sizes="(min-width: 1100px) 500px, 50vw"><img src="/media/tree-concepts/7b9899d2b7-1280.webp" alt="" width="1393" height="834" loading="lazy" decoding="async"></picture><picture><source type="image/avif" srcset="/media/tree-concepts/ff9c11ee75-640.avif 640w, /media/tree-concepts/ff9c11ee75-1280.avif 1280w, /media/tree-concepts/ff9c11ee75-1410.avif 1410w" sizes="(min-width: 1100px) 500px, 50vw"><source type="image/webp" srcset="/media/tree-concepts/ff9c11ee75-640.webp 640w, /media/tree-concepts/ff9c11ee75-1280.webp 1280w, /media/tree-concepts/ff9c11ee75-1410.webp 1410w" sizes="(min-width: 1100px) 500px, 50vw"><img src="/media/tree-concepts/ff9c11ee75-1280.webp" alt="" width="1410" height="725" loading="lazy" decoding="async"></picture><picture><source type="image/avif" srcset="/media/tree-concepts/9e08afa68d-640.avif 640w, /media/tree-concepts/9e08afa68d-1280.avif 1280w, /media/tree-concepts/9e08afa68d-1445.avif 1445w" sizes="(min-width: 1100px) 500px, 50vw"><source type="image/webp" srcset="/media/tree-concepts/9e08afa68d-640.webp 640w, /media/tree-concepts/9e08afa68d-1280.webp 1280w, /media/tree-concepts/9e08afa68d-1445.webp 1445w" sizes="(min-width: 1100px) 500px, 50vw"><img src="/media/tree-concepts/9e08afa68d-1280.webp" alt="" width="1445" height="744" loading="lazy" decoding="async"></picture></div></figure>
+<figure class="figure"><picture><source type="image/avif" srcset="/media/tree-concepts/5f0d904685-640.avif 640w, /media/tree-concepts/5f0d904685-1280.avif 1280w, /media/tree-concepts/5f0d904685-1421.avif 1421w" sizes="(min-width: 1100px) 1040px, 100vw"><source type="image/webp" srcset="/media/tree-concepts/5f0d904685-640.webp 640w, /media/tree-concepts/5f0d904685-1280.webp 1280w, /media/tree-concepts/5f0d904685-1421.webp 1421w" sizes="(min-width: 1100px) 1040px, 100vw"><img src="/media/tree-concepts/5f0d904685-1280.webp" alt="" width="1421" height="719" loading="lazy" decoding="async"></picture></figure>
+<p>These are quick 3D tests in Blender. I’m checking how the canopy reads when it clumps together, with taller trees rising out of it.</p>
+<hr>
+<p>Notes from the brainstorm:</p>
+<ul><li><strong>Rimu and tōtara</strong> are new heroes I’ve suggested for forests outside Northland. Rimu still sits in the Northland canopy blob as well.</li><li><strong>Some species share an asset and differ only by texture set.</strong> Just as trees have different texture sets so to can species. Ponga uses the mamaku model, kānuka uses the mānuka model, and southern rātā uses the northern rātā model.</li><li><strong>Gaps worth filling later:</strong><ul><li>Raupō and tussock, since the clutter has nothing for wetland or high country yet.</li><li>Kaikawaka as a montane hero.</li><li>Fruit trees for 1810–1872 garden land. Fact-check how widespread they were before using them. Might be able to use a scaled down canopy tree.</li></ul></li></ul>
